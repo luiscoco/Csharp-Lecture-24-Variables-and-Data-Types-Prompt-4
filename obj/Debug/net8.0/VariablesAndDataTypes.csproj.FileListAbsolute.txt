@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\bin\Debug\net8.0\VariablesAndDataTypes.exe
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\bin\Debug\net8.0\VariablesAndDataTypes.deps.json
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\bin\Debug\net8.0\VariablesAndDataTypes.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\bin\Debug\net8.0\VariablesAndDataTypes.dll
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\bin\Debug\net8.0\VariablesAndDataTypes.pdb
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\obj\Debug\net8.0\VariablesAndDataTypes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\obj\Debug\net8.0\VariablesAndDataTypes.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\obj\Debug\net8.0\VariablesAndDataTypes.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\obj\Debug\net8.0\VariablesAndDataTypes.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\obj\Debug\net8.0\VariablesAndDataTypes.dll
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\obj\Debug\net8.0\refint\VariablesAndDataTypes.dll
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\obj\Debug\net8.0\VariablesAndDataTypes.pdb
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\obj\Debug\net8.0\VariablesAndDataTypes.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 24 Variables and Data Types - Prompt 4\obj\Debug\net8.0\ref\VariablesAndDataTypes.dll
